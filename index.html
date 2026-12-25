@@ -877,7 +877,7 @@ section {
         <div class="kpi-label">已核實室內活動</div>
       </div>
       <div class="kpi-item" style="background:#B8F5EB;">
-        <div class="kpi-num">10+</div>
+        <div class="kpi-num" id="kpi-free-stu">10+</div>
         <div class="kpi-label">場館國中生免費</div>
       </div>
       <div class="kpi-item" style="background:#FFD6E5;">
@@ -1103,14 +1103,16 @@ section {
 
     <div class="matrix-wrap">
       <table class="matrix-table">
-        <thead>
+        <thead id="matrix-head">
           <tr>
             <th>場館與活動（點擊看詳情）</th>
             <th>地區</th>
             <th>12/25(五)</th>
-            <th>12/26–27</th>
+            <th>12/26(六)</th>
+            <th>12/27(日)</th>
             <th>12/28(一)</th>
             <th>12/29(二)</th>
+            <th>12/30(三)</th>
             <th>12/31(四)</th>
           </tr>
         </thead>
@@ -1177,6 +1179,63 @@ section {
   <div class="sheet-box" id="detail-content"></div>
 </div>
 
+<script id="week-config" type="application/json">
+{
+  "periodLabel": "2026/12/25–12/31",
+  "shortMonthLabel": "2026/12",
+  "snapshotDate": "2026/12/24",
+  "weekId": "20261225",
+  "mondayShort": "12/28",
+  "mondayLabel": "12/28（一）",
+  "mondayIndex": 3,
+  "matrixColumns": [
+    "12/25(五)",
+    "12/26(六)",
+    "12/27(日)",
+    "12/28(一)",
+    "12/29(二)",
+    "12/30(三)",
+    "12/31(四)"
+  ],
+  "defaultCalcIds": [
+    "yingge-combo",
+    "tfai-xinzhuang"
+  ],
+  "budgetBars": [
+    {
+      "label": "新莊影視聽 / 中正免費展",
+      "cost": 0,
+      "color": "#00C2A8"
+    },
+    {
+      "label": "北美館坂本龍一（4人）",
+      "cost": 90,
+      "color": "#3A86FF"
+    },
+    {
+      "label": "鶯歌雙館全日（國中免費）",
+      "cost": 360,
+      "color": "#FFD60A"
+    },
+    {
+      "label": "信義鐵博＋台灣設計館",
+      "cost": 700,
+      "color": "#FF7B54"
+    },
+    {
+      "label": "華山影像方舟（雙人套×2）",
+      "cost": 1680,
+      "color": "#FF4D8D"
+    },
+    {
+      "label": "松菸 VR《1874》4人優惠",
+      "cost": 3000,
+      "color": "#9B5DE5"
+    }
+  ]
+}
+</script>
+
 <script id="outing-data" type="application/json">
 [
   {
@@ -1189,10 +1248,16 @@ section {
     "hoursText": "1.5–2 小時",
     "dates": "2026/12/12 – 2027/04/13",
     "openHours": "週一至日 11:00–18:00（17:30 最後入場）",
-    "open1225": true,
-    "open1228": true,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": true,
+    "openWeek": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 500,
     "studentPrice": 400,
     "priceNote": "全票 500 元；國中生現場憑證享優待票（試算暫以 400 元估，依現場牌價為準；可用文化幣）",
@@ -1212,10 +1277,16 @@ section {
     "hoursText": "約 1 小時",
     "dates": "2026/12/01 – 2027/06/30",
     "openHours": "週一至日 10:00–18:00（17:00 最後入場）",
-    "open1225": true,
-    "open1228": true,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": true,
+    "openWeek": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 750,
     "studentPrice": 750,
     "priceNote": "單人 800 元；假日 4 人以上／平日 2 人以上優惠 750 元／人（須線上預約場次）",
@@ -1235,10 +1306,16 @@ section {
     "hoursText": "1.5–2 小時",
     "dates": "2026/12/25（開展）– 2027/04/06",
     "openHours": "週一至日 10:00–18:00（17:30 最後入場）",
-    "open1225": true,
-    "open1228": true,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": true,
+    "openWeek": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 420,
     "studentPrice": 420,
     "priceNote": "展期單人 450 元；雙人套票 840 元（4 人買 2 組平均 420 元／人）",
@@ -1258,10 +1335,16 @@ section {
     "hoursText": "1–1.5 小時",
     "dates": "2026/12/24（開展）– 2027/02/14",
     "openHours": "週一至日 10:00–18:00（17:00 最晚入場）",
-    "open1225": true,
-    "open1228": true,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": true,
+    "openWeek": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 440,
     "studentPrice": 440,
     "priceNote": "展期單人 450 元；雙人票 880 元（4 人買 2 組平均 440 元／人，可用文化幣）",
@@ -1281,10 +1364,16 @@ section {
     "hoursText": "1.5–2 小時",
     "dates": "常態策展空間",
     "openHours": "週二至日 10:00–18:00（週一休館）",
-    "open1225": true,
-    "open1228": false,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": false,
+    "openWeek": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 100,
     "studentPrice": 100,
     "priceNote": "單一門票 100 元，當日可自由進出設計館與不只是圖書館",
@@ -1304,10 +1393,16 @@ section {
     "hoursText": "1.5–2 小時",
     "dates": "2026/12/31 舉辦「當代館，晚點見」巡禮",
     "openHours": "週二至日 10:00–18:00（週一休館）",
-    "open1225": true,
-    "open1228": false,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": false,
+    "openWeek": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 100,
     "studentPrice": 50,
     "priceNote": "全票 100 元、台北市民／學生 50 元；週六日及國定假日 10:00–12:00 親子同行免費",
@@ -1327,10 +1422,16 @@ section {
     "hoursText": "2.5–3 小時",
     "dates": "2026/10/31 – 2027/03/14",
     "openHours": "週二至五、日 09:30–17:30；週六至 20:30（週一休館）",
-    "open1225": true,
-    "open1228": false,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": false,
+    "openWeek": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 30,
     "studentPrice": 15,
     "priceNote": "全票 30 元、台北市民／學生 15 元（週六 17–19 時場次 0 元）；必先 OPENTIX 預約",
@@ -1350,10 +1451,16 @@ section {
     "hoursText": "2–3 小時",
     "dates": "2026/08/15 – 2027/01/03（即將閉展）",
     "openHours": "週二至日 10:00–18:00（週一休館）",
-    "open1225": true,
-    "open1228": false,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": false,
+    "openWeek": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 250,
     "studentPrice": 200,
     "priceNote": "全票 250 元、學生 200 元（一票逛雙展區；週三憑學生證免費）",
@@ -1373,10 +1480,16 @@ section {
     "hoursText": "2–3 小時",
     "dates": "常設展全年開放",
     "openHours": "週二至日 09:30–17:00（週一休館，國定假日照開）",
-    "open1225": true,
-    "open1228": false,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": false,
+    "openWeek": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 30,
     "studentPrice": 15,
     "priceNote": "兩館聯票全票 30 元、學生半票 15 元（四館聯票 130／65 元可延伸鐵道部）",
@@ -1396,10 +1509,16 @@ section {
     "hoursText": "3–4 小時",
     "dates": "常設全年；《故宮之最》12/29 – 2027/03/28",
     "openHours": "週二至日 09:00–17:00（週一休館）",
-    "open1225": true,
-    "open1228": false,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": false,
+    "openWeek": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 150,
     "studentPrice": 0,
     "priceNote": "台灣籍成人 150 元；未滿 18 歲及本國在學學生全面免費",
@@ -1419,10 +1538,16 @@ section {
     "hoursText": "2.5–3 小時",
     "dates": "酒文化至 3/1｜動物沉浸至 3/21｜女性藝術至 1/17",
     "openHours": "週二至日 10:00–18:00（週一休館，國定假日照開）",
-    "open1225": true,
-    "open1228": false,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": false,
+    "openWeek": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 80,
     "studentPrice": 40,
     "priceNote": "全票 80 元、學生優待票 40 元（一票逛 1–5 樓，略過 B1 兒童區即可）",
@@ -1442,10 +1567,16 @@ section {
     "hoursText": "2–3 小時",
     "dates": "常態開放",
     "openHours": "週二至日 09:30–17:00（週一休館）",
-    "open1225": true,
-    "open1228": false,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": false,
+    "openWeek": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 100,
     "studentPrice": 50,
     "priceNote": "全票 100 元、學生優待票 50 元（可步行串聯松菸台灣設計館成全日遊）",
@@ -1465,10 +1596,16 @@ section {
     "hoursText": "2–2.5 小時",
     "dates": "《烙藝于圖》12/24–1/14｜新宿舍運動至 1/31",
     "openHours": "週一至日 09:00–18:00（天天開放）",
-    "open1225": true,
-    "open1228": true,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": true,
+    "openWeek": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 0,
     "studentPrice": 0,
     "priceNote": "全區免費參觀，免預約",
@@ -1488,10 +1625,16 @@ section {
     "hoursText": "5–6 小時",
     "dates": "高第 12/23–2027/04/06｜星塵之眼至 2027/03/01",
     "openHours": "週二至五 09:00–17:00；假日科教至 18:00、天文週六至 20:00（週一休館）",
-    "open1225": true,
-    "open1228": false,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": false,
+    "openWeek": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 660,
     "studentPrice": 550,
     "priceNote": "高第全票 520／學生 480＋天文展示場 40／20＋劇場 100／50（「星塵之眼」免費）",
@@ -1511,10 +1654,16 @@ section {
     "hoursText": "1–1.5 小時（加電影 3h）",
     "dates": "2026/12/04 – 2027/06/13",
     "openHours": "展覽 09:30–17:00（每月首週一休館，12/28 正常開館）",
-    "open1225": true,
-    "open1228": true,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": true,
+    "openWeek": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 0,
     "studentPrice": 0,
     "priceNote": "3F–5F 展覽免費；B1 紀錄片放映院 20 元／張（避開 12/27 嬰兒車場次）",
@@ -1534,10 +1683,16 @@ section {
     "hoursText": "1–1.5 小時",
     "dates": "《山海菁》12/22 新開展｜茶食展至 2027/06/22",
     "openHours": "平日 09:00–17:00；週末 09:00–17:30（12/28 正常開館）",
-    "open1225": true,
-    "open1228": true,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": true,
+    "openWeek": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 80,
     "studentPrice": 0,
     "priceNote": "全票 80 元；國內在學學生與新北市民免費",
@@ -1557,10 +1712,16 @@ section {
     "hoursText": "5–6 小時（單館各 2–3h）",
     "dates": "新美《無主之歌》12/19–3/21｜陶博雙年展至 12/27！",
     "openHours": "新美館 12/28 週一休；陶博館 12/28 照開（12/25–27 雙館皆開）",
-    "open1225": true,
-    "open1228": false,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": false,
+    "openWeek": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 180,
     "studentPrice": 0,
     "priceNote": "雙館全票合計 180 元（100+80）；兩位國中生雙館皆免費！",
@@ -1580,10 +1741,16 @@ section {
     "hoursText": "2–3 小時（加電影 4h）",
     "dates": "2026 常期特展",
     "openHours": "週三至日 11:00–20:00（12/28 週一、12/29 週二雙休）",
-    "open1225": true,
-    "open1228": false,
-    "open1229": false,
-    "open1231": true,
+    "openMonday": false,
+    "openWeek": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      true
+    ],
     "adultPrice": 0,
     "studentPrice": 0,
     "priceNote": "2F 特展免費（附免費語音導覽機）；影廳修復片全票 220–280／學生 180–220 元",
@@ -1603,10 +1770,16 @@ section {
     "hoursText": "2–3 小時",
     "dates": "《馭風乘浪》至 2027/05/09｜《海海人生》至 2027/03/01",
     "openHours": "平日 09:30–17:00；週末至 18:00（12/28 正常開館）",
-    "open1225": true,
-    "open1228": true,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": true,
+    "openWeek": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 80,
     "studentPrice": 0,
     "priceNote": "全票 80 元；國內在學學生與新北市民免費",
@@ -1626,10 +1799,16 @@ section {
     "hoursText": "2–2.5 小時",
     "dates": "特展至 2026/12/31 閉展（最後倒數！）",
     "openHours": "週二至日 10:00–17:00（週一休館）",
-    "open1225": true,
-    "open1228": false,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": false,
+    "openWeek": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 300,
     "studentPrice": 270,
     "priceNote": "一票通全票 300 元、學生／中永和居民 270 元（純室內百貨共構）",
@@ -1649,10 +1828,16 @@ section {
     "hoursText": "2–3 小時",
     "dates": "《創傷的發光體》2026/12/01 – 2027/11/07",
     "openHours": "週二至日 09:00–17:00（週一休館）",
-    "open1225": true,
-    "open1228": false,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": false,
+    "openWeek": [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 0,
     "studentPrice": 0,
     "priceNote": "全園區免費入園（目前暫無法停車，建議搭環狀線十四張站步行 5 分鐘）",
@@ -1672,10 +1857,16 @@ section {
     "hoursText": "2.5–3.5 小時",
     "dates": "2026/12/05 – 2027/10/30",
     "openHours": "平日 09:30–17:00；假日 09:30–18:00（12/28 正常開館）",
-    "open1225": true,
-    "open1228": true,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": true,
+    "openWeek": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 80,
     "studentPrice": 0,
     "priceNote": "全票 80 元一票遊紅毛城／小白宮／滬尾礮臺；學生與新北市民免費",
@@ -1695,10 +1886,16 @@ section {
     "hoursText": "4–5 小時（含車程串聯）",
     "dates": "即日起至 2027/08/22",
     "openHours": "平日 09:30–17:00；假日 09:30–18:00（12/28 正常開館）",
-    "open1225": true,
-    "open1228": true,
-    "open1229": true,
-    "open1231": true,
+    "openMonday": true,
+    "openWeek": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
     "adultPrice": 80,
     "studentPrice": 0,
     "priceNote": "全票 80 元；國內在學學生與新北市民免費（館間有山坡階梯，雨天需備傘）",
@@ -1714,7 +1911,22 @@ section {
 <script>
 (function() {
   "use strict";
+  const weekConfig = JSON.parse(document.getElementById("week-config").textContent);
   const items = JSON.parse(document.getElementById("outing-data").textContent);
+  const validIds = new Set(items.map(it => it.id));
+
+  function isMondayOpen(item) {
+    if (typeof item.openMonday === "boolean") return item.openMonday;
+    if (Array.isArray(item.openWeek)) return Boolean(item.openWeek[weekConfig.mondayIndex]);
+    return Boolean(item.open1228);
+  }
+
+  function getOpenWeek(item) {
+    if (Array.isArray(item.openWeek) && item.openWeek.length === weekConfig.matrixColumns.length) {
+      return item.openWeek;
+    }
+    return weekConfig.matrixColumns.map((_, idx) => idx === weekConfig.mondayIndex ? isMondayOpen(item) : true);
+  }
 
   const filterState = {
     city: "all",
@@ -1729,13 +1941,20 @@ section {
   let tableMonOnly = false;
 
   // Load persisted selections
-  const STORAGE_CALC = "tp_outing_calc_202612";
-  const STORAGE_CHECK = "tp_outing_check_202612";
+  const STORAGE_CALC = "tp_outing_calc_v1";
+  const LEGACY_STORAGE_CALC = "tp_outing_calc_202612";
+  const STORAGE_CHECK = "tp_outing_check_" + (weekConfig.weekId || "weekly");
 
-  let selectedCalcIds = new Set(["yingge-combo", "tfai-xinzhuang"]);
+  let selectedCalcIds = new Set((weekConfig.defaultCalcIds || []).filter(id => validIds.has(id)));
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_CALC));
-    if (Array.isArray(saved)) selectedCalcIds = new Set(saved);
+    const rawSaved = localStorage.getItem(STORAGE_CALC);
+    const rawFallback = rawSaved !== null ? rawSaved : localStorage.getItem(LEGACY_STORAGE_CALC);
+    if (rawFallback !== null) {
+      const saved = JSON.parse(rawFallback);
+      if (Array.isArray(saved)) {
+        selectedCalcIds = new Set(saved.filter(id => validIds.has(id)));
+      }
+    }
   } catch (e) {}
 
   function saveCalc() {
@@ -1775,7 +1994,7 @@ section {
     meta.appendChild(makeEl("span", "tag tag-blue", item.hoursText));
     if (item.studentPrice === 0) meta.appendChild(makeEl("span", "tag tag-green", "國中生免費"));
     if (item.countdown) meta.appendChild(makeEl("span", "tag tag-red", item.countdown));
-    else if (item.open1228) meta.appendChild(makeEl("span", "tag tag-teal", "12/28 有開"));
+    else if (isMondayOpen(item)) meta.appendChild(makeEl("span", "tag tag-teal", weekConfig.mondayShort + " 有開"));
     top.appendChild(meta);
 
     top.appendChild(makeEl("h3", "spot-title", item.name));
@@ -1811,8 +2030,8 @@ section {
     tags.style.marginBottom = "8px";
     tags.appendChild(makeEl("span", "tag tag-yellow", item.city + "・" + item.district));
     tags.appendChild(makeEl("span", "tag tag-blue", item.duration + "（" + item.hoursText + "）"));
-    if (item.open1228) tags.appendChild(makeEl("span", "tag tag-green", "12/28 週一照開"));
-    else tags.appendChild(makeEl("span", "tag tag-pink", "12/28 週一休館"));
+    if (isMondayOpen(item)) tags.appendChild(makeEl("span", "tag tag-green", weekConfig.mondayShort + " 週一照開"));
+    else tags.appendChild(makeEl("span", "tag tag-pink", weekConfig.mondayShort + " 週一休館"));
     titleWrap.appendChild(tags);
 
     const h2 = makeEl("h2", "", item.name);
@@ -1900,7 +2119,7 @@ section {
     const filtered = items.filter(it => {
       if (filterState.city !== "all" && it.city !== filterState.city) return false;
       if (filterState.dur !== "all" && it.duration !== filterState.dur) return false;
-      if (filterState.monOnly && !it.open1228) return false;
+      if (filterState.monOnly && !isMondayOpen(it)) return false;
       if (filterState.freeStu && it.studentPrice !== 0) return false;
       if (filterState.countdownOnly && !it.countdown) return false;
       if (q) {
@@ -1965,23 +2184,20 @@ section {
 
     const bars = document.getElementById("budget-bars");
     clearEl(bars);
-    const sample = [
-      { label: "新莊影視聽 / 中正免費展", cost: 0, color: "#00C2A8" },
-      { label: "北美館坂本龍一（4人）", cost: 90, color: "#3A86FF" },
-      { label: "鶯歌雙館全日（國中免費）", cost: 360, color: "#FFD60A" },
-      { label: "信義鐵博＋台灣設計館", cost: 700, color: "#FF7B54" },
-      { label: "華山影像方舟（雙人套×2）", cost: 1680, color: "#FF4D8D" },
-      { label: "松菸 VR《1874》4人優惠", cost: 3000, color: "#9B5DE5" }
-    ];
+    const sample = Array.isArray(weekConfig.budgetBars) && weekConfig.budgetBars.length
+      ? weekConfig.budgetBars
+      : [];
+    const maxCost = Math.max(1, ...sample.map(s => Number(s.cost) || 0));
     sample.forEach(s => {
+      const cost = Number(s.cost) || 0;
       const wrap = makeEl("div");
       const top = makeEl("div", "bar-row-label");
       top.appendChild(makeEl("span", "", s.label));
-      top.appendChild(makeEl("span", "", s.cost === 0 ? "免費" : formatNTD(s.cost)));
+      top.appendChild(makeEl("span", "", cost === 0 ? "免費" : formatNTD(cost)));
       const track = makeEl("div", "bar-track");
       const fill = makeEl("div", "bar-fill");
-      fill.style.width = Math.max(3, Math.round((s.cost / 3000) * 100)) + "%";
-      fill.style.background = s.color;
+      fill.style.width = Math.max(3, Math.round((cost / maxCost) * 100)) + "%";
+      fill.style.background = s.color || "#3A86FF";
       track.appendChild(fill);
       wrap.appendChild(top);
       wrap.appendChild(track);
@@ -1990,17 +2206,26 @@ section {
   }
 
   function renderMatrix() {
+    const thead = document.getElementById("matrix-head");
+    if (thead) {
+      clearEl(thead);
+      const hr = document.createElement("tr");
+      ["場館與活動（點擊看詳情）", "地區", ...weekConfig.matrixColumns].forEach(label => {
+        hr.appendChild(makeEl("th", "", label));
+      });
+      thead.appendChild(hr);
+    }
     const tbody = document.getElementById("matrix-body");
     clearEl(tbody);
     items.forEach(item => {
-      if (tableMonOnly && !item.open1228) return;
+      if (tableMonOnly && !isMondayOpen(item)) return;
       const tr = document.createElement("tr");
-      if (highlightMon && item.open1228) tr.classList.add("hl-mon");
+      if (highlightMon && isMondayOpen(item)) tr.classList.add("hl-mon");
       const tdName = makeEl("td", "", item.name);
       tdName.style.cursor = "pointer";
       tr.appendChild(tdName);
       tr.appendChild(makeEl("td", "", item.city.replace("市","") + " " + item.district));
-      [item.open1225, true, item.open1228, item.open1229, item.open1231].forEach(isOpen => {
+      getOpenWeek(item).forEach(isOpen => {
         const td = document.createElement("td");
         td.appendChild(makeEl("span", isOpen ? "status-open" : "status-closed", isOpen ? "開放" : "休館"));
         tr.appendChild(td);
@@ -2148,7 +2373,20 @@ section {
     });
   }
 
+  const monOnlyBtn = document.getElementById("btn-mon-only");
+  if (monOnlyBtn) monOnlyBtn.textContent = "📅 只看 " + weekConfig.mondayLabel + "有開";
+  const heroMonBtn = document.getElementById("hero-mon-btn");
+  if (heroMonBtn) heroMonBtn.textContent = "看 " + weekConfig.mondayShort + " 週一開館救星";
+  const hlMonBtn = document.getElementById("btn-hl-mon");
+  if (hlMonBtn) hlMonBtn.textContent = "✨ 高亮 " + weekConfig.mondayLabel + "有開救星";
+  const filterMonTblBtn = document.getElementById("btn-filter-mon-table");
+  if (filterMonTblBtn) filterMonTblBtn.textContent = "只顯示 " + weekConfig.mondayShort + " 有開";
+
   document.getElementById("kpi-total").textContent = String(items.length);
+  const kpiFreeStu = document.getElementById("kpi-free-stu");
+  if (kpiFreeStu) {
+    kpiFreeStu.textContent = String(items.filter(it => Number(it.studentPrice) === 0).length);
+  }
   renderExplorer();
   renderBudgetCalc();
   renderMatrix();
