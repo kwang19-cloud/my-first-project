@@ -1,0 +1,2158 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#FFFDF7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="雙北室內出遊">
+<meta property="og:title" content="雙北全家室內出遊全攻略（2026/12 歲末連假版）">
+<meta property="og:description" content="2大＋2國中生・23項核實室內活動・12/28週一開館救星・四人門票即時試算">
+<meta property="og:type" content="website">
+<title>雙北全家室內出遊全攻略（2026/12 歲末連假版）</title>
+<style>
+:root {
+  --bg: #FFFDF7;
+  --ink: #1E1E24;
+  --muted: #4E4E5E;
+  --pink: #FF4D8D;
+  --yellow: #FFD60A;
+  --teal: #00C2A8;
+  --blue: #3A86FF;
+  --orange: #FF7B54;
+  --purple: #9B5DE5;
+  --card-bg: #FFFFFF;
+  --border: 2.5px solid #1E1E24;
+  --shadow: 4px 4px 0 #1E1E24;
+  --shadow-sm: 3px 3px 0 #1E1E24;
+  --radius: 16px;
+  --font-main: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "微軟正黑體", -apple-system, BlinkMacSystemFont, sans-serif;
+  --nav-h: 64px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg);
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--ink);
+  background-color: var(--bg);
+  background-image: radial-gradient(rgba(30,30,36,0.09) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+  line-height: 1.55;
+  overflow-x: hidden;
+  padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 12px) + 24px);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Sticky Top Bar */
+.top-bar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 253, 247, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: var(--border);
+  padding: 10px 16px;
+}
+
+.top-bar-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 900;
+  font-size: 16px;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.brand-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--pink);
+  border: 2px solid var(--ink);
+  flex-shrink: 0;
+}
+
+.desktop-nav {
+  display: none;
+  gap: 8px;
+}
+
+.desktop-nav a {
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.desktop-nav a:hover,
+.desktop-nav a.active {
+  background: var(--yellow);
+  border-color: var(--ink);
+}
+
+.top-badge {
+  font-size: 12px;
+  font-weight: 900;
+  padding: 4px 10px;
+  background: var(--yellow);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Main Container */
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px 16px 24px;
+}
+
+section {
+  scroll-margin-top: 68px;
+  margin-bottom: 36px;
+}
+
+/* Cards & Tags */
+.m-card {
+  background: var(--card-bg);
+  border: var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 18px;
+}
+
+.m-card-sm {
+  background: var(--card-bg);
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+  padding: 12px 14px;
+}
+
+.pill-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 2px 2px 0 var(--ink);
+  background: var(--yellow);
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border: 1.8px solid var(--ink);
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.tag-pink { background: #FFD6E5; }
+.tag-yellow { background: #FFF1A8; }
+.tag-teal { background: #B8F5EB; }
+.tag-blue { background: #CFE2FF; }
+.tag-orange { background: #FFD8CA; }
+.tag-red { background: #FF4D8D; color: #FFF; }
+.tag-green { background: #00C2A8; color: #FFF; }
+.tag-dark { background: var(--ink); color: #FFF; }
+
+.m-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: var(--font-main);
+  font-size: 14px;
+  font-weight: 800;
+  min-height: 40px;
+  padding: 8px 14px;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  background: #FFF;
+  color: var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.12s ease;
+  white-space: nowrap;
+}
+
+.m-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.m-btn.active {
+  background: var(--ink);
+  color: #FFF;
+}
+
+.btn-pink { background: var(--pink); color: #FFF; }
+.btn-yellow { background: var(--yellow); color: var(--ink); }
+.btn-teal { background: var(--teal); color: #FFF; }
+.btn-blue { background: var(--blue); color: #FFF; }
+
+/* Hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 22px 18px;
+  background: #FFF;
+  border: var(--border);
+  border-radius: 20px;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.hero-title {
+  font-size: clamp(28px, 6.5vw, 46px);
+  font-weight: 900;
+  line-height: 1.18;
+  margin: 12px 0 12px;
+  text-shadow: 3px 3px 0 var(--yellow);
+}
+
+.hero-sub {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.kpi-item {
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  padding: 12px 10px;
+  text-align: center;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.kpi-num {
+  font-size: clamp(22px, 5vw, 32px);
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.kpi-label {
+  font-size: 12px;
+  font-weight: 800;
+  margin-top: 4px;
+  color: var(--ink);
+}
+
+/* Section Header */
+.sec-head {
+  margin-bottom: 14px;
+}
+
+.sec-title {
+  font-size: clamp(22px, 5vw, 28px);
+  font-weight: 900;
+  margin-top: 6px;
+  line-height: 1.25;
+}
+
+.sec-sub {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+/* Search & Filter Bar */
+.search-wrap {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.search-input {
+  width: 100%;
+  font-family: var(--font-main);
+  font-size: 15px;
+  font-weight: 700;
+  padding: 11px 40px 11px 14px;
+  border: var(--border);
+  border-radius: 14px;
+  background: #FFF;
+  box-shadow: var(--shadow-sm);
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: var(--blue);
+}
+
+.search-clear {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #EEE;
+  border: none;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  font-weight: 900;
+  cursor: pointer;
+  display: none;
+}
+
+.filter-scroll {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 2px 2px 10px;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.filter-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.filter-chip {
+  flex-shrink: 0;
+  font-family: var(--font-main);
+  font-size: 13.5px;
+  font-weight: 800;
+  padding: 8px 14px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: #FFF;
+  color: var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+  cursor: pointer;
+  min-height: 38px;
+}
+
+.filter-chip.active {
+  background: var(--ink);
+  color: #FFF;
+}
+
+.filter-chip.toggle-on {
+  background: var(--teal);
+  color: #FFF;
+}
+
+.filter-chip.toggle-stu {
+  background: var(--pink);
+  color: #FFF;
+}
+
+.result-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 4px 0 12px;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--muted);
+}
+
+/* Cards Grid */
+.spots-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.spot-card {
+  background: #FFF;
+  border: var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 15px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+
+.spot-card:active {
+  transform: scale(0.985);
+}
+
+.spot-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.spot-title {
+  font-size: 17.5px;
+  font-weight: 900;
+  line-height: 1.3;
+  margin-top: 8px;
+}
+
+.spot-venue {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.spot-desc {
+  font-size: 14px;
+  font-weight: 600;
+  color: #383844;
+  margin-top: 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.spot-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 2px dashed rgba(30,30,36,0.16);
+  font-size: 13.5px;
+  font-weight: 900;
+}
+
+/* Routes Grid */
+.routes-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.route-step {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin: 8px 0;
+  padding: 10px 12px;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  background: #FFFDF7;
+}
+
+.step-time {
+  font-size: 12.5px;
+  font-weight: 900;
+  padding: 3px 8px;
+  border-radius: 7px;
+  border: 1.8px solid var(--ink);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* Budget Calculator */
+.budget-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.budget-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.budget-num {
+  font-size: clamp(22px, 6vw, 32px);
+  font-weight: 900;
+  margin-top: 2px;
+}
+
+.calc-picker {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  max-height: 290px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.calc-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  background: #FFF;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.calc-item.checked {
+  background: #FFF1A8;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.calc-item input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--pink);
+  flex-shrink: 0;
+}
+
+/* CSS Horizontal Bar Chart (100% responsive) */
+.bar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.bar-row-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.bar-track {
+  height: 14px;
+  background: #F1EFE9;
+  border: 1.8px solid var(--ink);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+/* Matrix Table (Horizontal Scroll + Sticky First Column) */
+.matrix-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: var(--border);
+  border-radius: 16px;
+  background: #FFF;
+  box-shadow: var(--shadow);
+}
+
+.matrix-table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+.matrix-table th {
+  background: var(--ink);
+  color: #FFF;
+  padding: 11px 8px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.matrix-table th:first-child,
+.matrix-table td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  text-align: left;
+  padding-left: 12px;
+  min-width: 165px;
+  max-width: 185px;
+}
+
+.matrix-table th:first-child {
+  z-index: 3;
+}
+
+.matrix-table td:first-child {
+  background: #FFF;
+  border-right: 2px solid rgba(30,30,36,0.12);
+}
+
+.matrix-table td {
+  padding: 10px 8px;
+  border-bottom: 1.5px solid rgba(30,30,36,0.12);
+  text-align: center;
+}
+
+.matrix-table tr.hl-mon td {
+  background: #E8FFF9;
+}
+
+.status-open {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #B8F5EB;
+  border: 1.8px solid var(--ink);
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.status-closed {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #FFD6E5;
+  border: 1.8px solid var(--ink);
+  font-size: 12px;
+  font-weight: 900;
+  color: #9A1142;
+}
+
+/* Checklist */
+.check-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  background: #FFF;
+  box-shadow: 2px 2px 0 var(--ink);
+  cursor: pointer;
+  margin-bottom: 10px;
+  font-size: 14.5px;
+  font-weight: 700;
+}
+
+.check-row.done {
+  background: #E8FFF9;
+  text-decoration: line-through;
+  color: #4D5E5A;
+}
+
+.check-row input {
+  width: 22px;
+  height: 22px;
+  margin-top: 1px;
+  accent-color: var(--teal);
+  flex-shrink: 0;
+}
+
+/* Bottom Navigation Bar (Mobile App Style) */
+.bottom-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  background: rgba(255, 253, 247, 0.96);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-top: var(--border);
+  padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 4px));
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+}
+
+.bnav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 800;
+  padding: 5px 2px;
+  border-radius: 10px;
+  border: 1.5px solid transparent;
+}
+
+.bnav-item span.ico {
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.bnav-item.active {
+  background: var(--yellow);
+  border-color: var(--ink);
+}
+
+/* Bottom Sheet / Modal */
+.sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(30, 30, 36, 0.56);
+  z-index: 100;
+  display: none;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.sheet-backdrop.open {
+  display: flex;
+}
+
+.sheet-box {
+  width: 100%;
+  max-width: 640px;
+  max-height: 88vh;
+  background: var(--bg);
+  border-top: 3px solid var(--ink);
+  border-left: 3px solid var(--ink);
+  border-right: 3px solid var(--ink);
+  border-radius: 22px 22px 0 0;
+  padding: 16px 18px calc(20px + env(safe-area-inset-bottom, 8px));
+  overflow-y: auto;
+  animation: sheetUp 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes sheetUp {
+  from { transform: translateY(40px); opacity: 0.4; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.sheet-handle {
+  width: 44px;
+  height: 5px;
+  background: rgba(30,30,36,0.28);
+  border-radius: 999px;
+  margin: 0 auto 14px;
+}
+
+.detail-row {
+  background: #FFF;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+.detail-label {
+  font-size: 12px;
+  font-weight: 900;
+  color: var(--muted);
+}
+
+.detail-val {
+  font-size: 15px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.footer-note {
+  text-align: center;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--muted);
+  padding: 16px 8px 8px;
+}
+
+/* Tablet & Desktop Breakpoints */
+@media (min-width: 680px) {
+  .spots-grid { grid-template-columns: repeat(2, 1fr); }
+  .calc-picker { grid-template-columns: repeat(2, 1fr); }
+  .sheet-backdrop { align-items: center; padding: 20px; }
+  .sheet-box {
+    border: 3px solid var(--ink);
+    border-radius: 22px;
+    box-shadow: 8px 8px 0 var(--ink);
+    padding: 24px 28px;
+  }
+  .sheet-handle { display: none; }
+}
+
+@media (min-width: 960px) {
+  body { padding-bottom: 40px; }
+  .bottom-nav { display: none; }
+  .desktop-nav { display: flex; }
+  .spots-grid { grid-template-columns: repeat(3, 1fr); }
+  .routes-grid { grid-template-columns: repeat(3, 1fr); }
+  .budget-layout { grid-template-columns: 1.3fr 0.7fr; }
+  .check-layout { grid-template-columns: 1.1fr 0.9fr; }
+  .hero { padding: 32px 34px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .sheet-box { animation: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="top-bar">
+  <div class="top-bar-inner">
+    <a href="#top" class="brand">
+      <span class="brand-dot"></span>
+      <span>雙北室內出遊 2026/12</span>
+    </a>
+    <nav class="desktop-nav" aria-label="主導覽">
+      <a href="#explore">探索 23 景點</a>
+      <a href="#routes">全日路線</a>
+      <a href="#budget">預算與倒數</a>
+      <a href="#matrix">開休館表</a>
+      <a href="#checklist">行前清單</a>
+    </nav>
+    <span class="top-badge">2大＋2國中生</span>
+  </div>
+</header>
+
+<main class="container" id="top">
+
+  <!-- Hero Section -->
+  <section class="hero" aria-label="總覽">
+    <span class="pill-badge" style="background:var(--pink);color:#FFF;">2026 歲末連假全攻略</span>
+    <h1 class="hero-title">雙北全家室內出遊全攻略</h1>
+    <p class="hero-sub">專為「2 大＋2 位國中生」核實篩選（2026/12/22–12/31）：高話題特展、博物館與雙館一日遊，避開手作 DIY 與跑跳行程，下雨天也能玩得有深度！</p>
+    <div class="hero-tags">
+      <span class="tag tag-yellow">2 大＋2 國中生</span>
+      <span class="tag tag-teal">台北市＋新北市</span>
+      <span class="tag tag-blue">純室內防雨首選</span>
+      <span class="tag tag-pink">無手作・無跑跳</span>
+    </div>
+    <div class="hero-actions">
+      <a href="#explore" class="m-btn btn-yellow">開始探索 23 項活動 ↓</a>
+      <a href="#matrix" class="m-btn" id="hero-mon-btn">看 12/28 週一開館救星</a>
+    </div>
+    <div class="kpi-grid">
+      <div class="kpi-item" style="background:#FFF1A8;">
+        <div class="kpi-num" id="kpi-total">23</div>
+        <div class="kpi-label">已核實室內活動</div>
+      </div>
+      <div class="kpi-item" style="background:#B8F5EB;">
+        <div class="kpi-num">10+</div>
+        <div class="kpi-label">場館國中生免費</div>
+      </div>
+      <div class="kpi-item" style="background:#FFD6E5;">
+        <div class="kpi-num">3 條</div>
+        <div class="kpi-label">步行串聯全日線</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: Explore & Filter -->
+  <section id="explore">
+    <div class="sec-head">
+      <span class="pill-badge" style="background:var(--teal);color:#FFF;">INTERACTIVE EXPLORER</span>
+      <h2 class="sec-title">一鍵篩選 23 項雙北精選活動</h2>
+      <p class="sec-sub">橫向滑動點選條件，點擊任一卡片可開啟完整票價、營業時間、Google 地圖導航與官網連結。</p>
+    </div>
+
+    <div class="search-wrap">
+      <input type="search" id="search-input" class="search-input" placeholder="🔍 搜尋展名、場館或行政區（如：故宮、信義、VR）">
+      <button type="button" id="search-clear" class="search-clear" aria-label="清除搜尋">✕</button>
+    </div>
+
+    <div class="filter-scroll" role="group" aria-label="地區與時長篩選">
+      <button type="button" class="filter-chip active" data-f-city="all">全部地區</button>
+      <button type="button" class="filter-chip" data-f-city="台北市">台北市</button>
+      <button type="button" class="filter-chip" data-f-city="新北市">新北市</button>
+      <button type="button" class="filter-chip active" data-f-dur="all">全部時長</button>
+      <button type="button" class="filter-chip" data-f-dur="短程">短程 2h內</button>
+      <button type="button" class="filter-chip" data-f-dur="半日遊">半日 2–4h</button>
+      <button type="button" class="filter-chip" data-f-dur="全日遊">全日 4h+</button>
+    </div>
+
+    <div class="filter-scroll" role="group" aria-label="快速篩選開關">
+      <button type="button" class="filter-chip" id="btn-mon-only">📅 只看 12/28（一）有開</button>
+      <button type="button" class="filter-chip" id="btn-free-stu">🎓 只看國中生免費</button>
+      <button type="button" class="filter-chip" id="btn-countdown-only">🔥 只看倒數／新開展</button>
+    </div>
+
+    <div class="result-bar">
+      <span id="explorer-summary">目前顯示 23 項活動</span>
+      <button type="button" id="btn-reset-filters" style="background:none;border:none;color:var(--blue);font-weight:900;font-size:13.5px;cursor:pointer;display:none;">重設條件</button>
+    </div>
+
+    <div class="spots-grid" id="explorer-cards"></div>
+  </section>
+
+  <!-- Section 2: Full Day Combos -->
+  <section id="routes">
+    <div class="sec-head">
+      <span class="pill-badge" style="background:var(--orange);color:#FFF;">FULL DAY COMBOS</span>
+      <h2 class="sec-title">3 條步行串聯「全日雙館室內線」</h2>
+      <p class="sec-sub">步行 2–10 分鐘無縫轉場，免煩惱雨天交通，4–6 小時充實放電。</p>
+    </div>
+
+    <div class="routes-grid">
+      <div class="m-card" style="display:flex;flex-direction:column;justify-content:space-between;">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:8px;">
+            <span class="tag tag-orange">路線 A｜台北士林</span>
+            <span class="tag tag-dark">5–6 小時</span>
+          </div>
+          <h3 style="font-size:21px;font-weight:900;margin-bottom:10px;">士林科教美學雙館線</h3>
+          <div class="route-step">
+            <span class="step-time" style="background:var(--yellow);">上午</span>
+            <div><strong>臺北天文館</strong><br><span style="font-size:13px;color:var(--muted);">「星塵之眼」免費特展＋球幕宇宙劇場（前 3 日電約）</span></div>
+          </div>
+          <div class="route-step">
+            <span class="step-time" style="background:#CFE2FF;">午餐</span>
+            <div><strong>步行 2 分鐘轉場</strong><br><span style="font-size:13px;color:var(--muted);">館內餐飲或士林周邊室內餐廳</span></div>
+          </div>
+          <div class="route-step">
+            <span class="step-time" style="background:#FFD6E5;">下午</span>
+            <div><strong>科教館《高第逝世百年特展》</strong><br><span style="font-size:13px;color:var(--muted);">12/23 新開展！手稿、3D 懸鏈線模型與光影劇場</span></div>
+          </div>
+        </div>
+        <div class="m-card-sm" style="background:#FFF1A8;margin-top:10px;font-size:13.5px;font-weight:800;">
+          💰 四人門票估：約 NT$ 2,420｜避開 12/28（一）
+        </div>
+      </div>
+
+      <div class="m-card" style="display:flex;flex-direction:column;justify-content:space-between;">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:8px;">
+            <span class="tag tag-blue">路線 B｜台北信義</span>
+            <span class="tag tag-dark">4.5–5.5 小時</span>
+          </div>
+          <h3 style="font-size:21px;font-weight:900;margin-bottom:10px;">信義工業設計雙館線</h3>
+          <div class="route-step">
+            <span class="step-time" style="background:var(--yellow);">上午</span>
+            <div><strong>國家鐵道博物館（柴電工場）</strong><br><span style="font-size:13px;color:var(--muted);">百年臺北機廠軌道、實體柴電機車與機械構造展示</span></div>
+          </div>
+          <div class="route-step">
+            <span class="step-time" style="background:#CFE2FF;">午餐</span>
+            <div><strong>步行直達松菸／大巨蛋</strong><br><span style="font-size:13px;color:var(--muted);">全區室內餐廳選擇極多，雨天免淋雨</span></div>
+          </div>
+          <div class="route-step">
+            <span class="step-time" style="background:#B8F5EB;">下午</span>
+            <div><strong>台灣設計館＋不只是圖書館</strong><br><span style="font-size:13px;color:var(--muted);">可再視預算加碼松菸 VR《1874 那一夜》</span></div>
+          </div>
+        </div>
+        <div class="m-card-sm" style="background:#CFE2FF;margin-top:10px;font-size:13.5px;font-weight:800;">
+          💰 四人門票估：NT$ 700（不含 VR）｜避開 12/28（一）
+        </div>
+      </div>
+
+      <div class="m-card" style="display:flex;flex-direction:column;justify-content:space-between;">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:8px;">
+            <span class="tag tag-pink">路線 C｜新北鶯歌</span>
+            <span class="tag tag-dark">5–6 小時</span>
+          </div>
+          <h3 style="font-size:21px;font-weight:900;margin-bottom:10px;">鶯歌雙館高 CP 藝文線</h3>
+          <div class="route-step">
+            <span class="step-time" style="background:var(--yellow);">上午</span>
+            <div><strong>新北市美術館</strong><br><span style="font-size:13px;color:var(--muted);">12/19 新展《無主之歌》＋李梅樹等前輩藝術家雙展</span></div>
+          </div>
+          <div class="route-step">
+            <span class="step-time" style="background:#CFE2FF;">午餐</span>
+            <div><strong>步行 10 分鐘串聯</strong><br><span style="font-size:13px;color:var(--muted);">臺鐵／三鶯線鶯歌站周邊用餐，交通便利</span></div>
+          </div>
+          <div class="route-step">
+            <span class="step-time" style="background:#FFD6E5;">下午</span>
+            <div><strong>鶯歌陶瓷博物館《陶藝雙年展》</strong><br><span style="font-size:13px;color:var(--muted);">國際當代陶藝大型裝置，<strong>展期最後倒數至 12/27！</strong></span></div>
+          </div>
+        </div>
+        <div class="m-card-sm" style="background:#B8F5EB;margin-top:10px;font-size:13.5px;font-weight:800;">
+          💰 四人門票估：僅 NT$ 360（國中生雙館全免！）
+        </div>
+      </div>
+    </div>
+
+    <div class="m-card-sm" style="background:#FFF;margin-top:14px;font-size:13.5px;font-weight:700;">
+      ⛰️ <strong>山城一日備案</strong>：瑞芳「黃金博物館《金銀島》特展」（全票 80 元／國中生免費，12/28 週一照開；山區冬季需備雨具）。
+    </div>
+  </section>
+
+  <!-- Section 3: Budget Calculator & Countdown -->
+  <section id="budget">
+    <div class="sec-head">
+      <span class="pill-badge" style="background:var(--yellow);color:var(--ink);">BUDGET &amp; COUNTDOWN</span>
+      <h2 class="sec-title">四人門票試算 ＆ 歲末閉展倒數</h2>
+      <p class="sec-sub">勾選想去的活動，自動套用「2 名台籍成人＋2 名在學國中生」門票優惠並存檔於手機。</p>
+    </div>
+
+    <div class="budget-layout">
+      <div class="m-card">
+        <div class="budget-summary">
+          <div class="m-card-sm" style="background:#FFF1A8;">
+            <div style="font-size:12px;font-weight:800;color:var(--muted);">已選行程｜四人總門票</div>
+            <div id="calc-total" class="budget-num">NT$ 0</div>
+          </div>
+          <div class="m-card-sm" style="background:#B8F5EB;">
+            <div style="font-size:12px;font-weight:800;color:var(--muted);">學生證省下（比 4 全票）</div>
+            <div id="calc-saved" class="budget-num" style="color:#006D5E;">NT$ 0</div>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+          <strong style="font-size:15px;">勾選行程累加（<span id="calc-count">0</span> 項）</strong>
+          <button type="button" class="m-btn" id="btn-reset-calc" style="min-height:32px;padding:4px 12px;font-size:12.5px;">清空勾選</button>
+        </div>
+
+        <div class="calc-picker" id="calc-picker"></div>
+
+        <h3 style="font-size:15px;font-weight:900;margin-top:18px;">熱門行程四人門票對比</h3>
+        <div class="bar-list" id="budget-bars"></div>
+      </div>
+
+      <div class="m-card" style="display:flex;flex-direction:column;justify-content:space-between;gap:12px;">
+        <div>
+          <span class="tag tag-red" style="margin-bottom:8px;">🔥 歲末閉展倒數雷達</span>
+          <h3 style="font-size:19px;font-weight:900;margin-bottom:12px;">錯過就沒了！優先卡位這 4 檔</h3>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div class="m-card-sm" style="background:#FFD6E5;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:900;font-size:15px;">
+                <span>鶯歌陶博館《陶藝雙年展》</span>
+                <span class="tag tag-red">12/27 止</span>
+              </div>
+              <p style="font-size:13px;font-weight:700;margin-top:4px;">剩最後週末！12/28 起僅剩常設展。</p>
+            </div>
+            <div class="m-card-sm" style="background:#FFD8CA;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:900;font-size:15px;">
+                <span>世界宗教博物館《光在萬物》</span>
+                <span class="tag tag-orange">12/31 止</span>
+              </div>
+              <p style="font-size:13px;font-weight:700;margin-top:4px;">永和比漾廣場純室內，跨年後閉展。</p>
+            </div>
+            <div class="m-card-sm" style="background:#FFF1A8;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:900;font-size:15px;">
+                <span>臺北當代藝術館 暫別巡禮</span>
+                <span class="tag tag-yellow">12/31 演出</span>
+              </div>
+              <p style="font-size:13px;font-weight:700;margin-top:4px;">館舍整修前最後檔期，假日早場親子免票。</p>
+            </div>
+            <div class="m-card-sm" style="background:#B8F5EB;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:900;font-size:15px;">
+                <span>忠泰美術館《藤本壯介》</span>
+                <span class="tag tag-teal">1/3 閉展</span>
+              </div>
+              <p style="font-size:13px;font-weight:700;margin-top:4px;">大阪萬博 1:5 大模型最後兩週，週三學生免費。</p>
+            </div>
+          </div>
+        </div>
+        <div style="font-size:12px;font-weight:700;color:var(--muted);">
+          註：實際票價與學生優惠以現場證件查驗為準。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Opening Matrix -->
+  <section id="matrix">
+    <div class="sec-head">
+      <span class="pill-badge" style="background:var(--purple);color:#FFF;">OPENING MATRIX</span>
+      <h2 class="sec-title">12/25–12/31 開休館避雷表</h2>
+      <p class="sec-sub">左右滑動表格查看每日狀態，點擊任一列即可看該場館詳情。</p>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+      <button type="button" class="m-btn btn-teal" id="btn-hl-mon">✨ 高亮 12/28（一）有開救星</button>
+      <button type="button" class="m-btn" id="btn-filter-mon-table">只顯示 12/28 有開</button>
+    </div>
+
+    <div class="matrix-wrap">
+      <table class="matrix-table">
+        <thead>
+          <tr>
+            <th>場館與活動（點擊看詳情）</th>
+            <th>地區</th>
+            <th>12/25(五)</th>
+            <th>12/26–27</th>
+            <th>12/28(一)</th>
+            <th>12/29(二)</th>
+            <th>12/31(四)</th>
+          </tr>
+        </thead>
+        <tbody id="matrix-body"></tbody>
+      </table>
+    </div>
+    <p style="font-size:12.5px;font-weight:700;color:var(--muted);margin-top:8px;">
+      ⚠️ 特別留意：新莊國家影視聽中心 12/28–12/29 週一二雙休；陶博館雙年展至 12/27 止（12/28 起剩常設展）。
+    </p>
+  </section>
+
+  <!-- Section 5: Checklist & Quick Guide -->
+  <section id="checklist">
+    <div class="sec-head">
+      <span class="pill-badge" style="background:var(--teal);color:#FFF;">READY TO GO</span>
+      <h2 class="sec-title">行前 30 秒檢查清單 ＆ 決策指南</h2>
+      <p class="sec-sub">點擊即可勾選，勾選進度會自動記在手機瀏覽器裡！</p>
+    </div>
+
+    <div class="check-layout">
+      <div class="m-card">
+        <h3 style="font-size:18px;font-weight:900;margin-bottom:12px;">出發前必做 6 件事</h3>
+        <div id="checklist-items">
+          <label class="check-row" data-ck="0"><input type="checkbox"><span><strong>必帶證件</strong>：兩位國中生攜帶「當學期註冊章學生證正本」（故宮、新美館、新北公立館享免票或半價）。</span></label>
+          <label class="check-row" data-ck="1"><input type="checkbox"><span><strong>熱門預約</strong>：北美館《坂本龍一展》需上 OPENTIX 搶分時票；松菸 VR《1874 那一夜》需先線上訂場次。</span></label>
+          <label class="check-row" data-ck="2"><input type="checkbox"><span><strong>交通停車避雷</strong>：景美紀念園區暫無法停車且出入口異動，改搭環狀線「十四張站」步行 5 分鐘。</span></label>
+          <label class="check-row" data-ck="3"><input type="checkbox"><span><strong>寄物與裝備</strong>：富邦美術館、北美館、當代館雙肩背包強制寄物；新莊影視聽中心互動需自備手機。</span></label>
+          <label class="check-row" data-ck="4"><input type="checkbox"><span><strong>最後入場時間</strong>：多數館舍閉館前 30 分鐘停售；松菸 VR 與華山《與幾米頭碰頭》為 17:00 最晚入場。</span></label>
+          <label class="check-row" data-ck="5"><input type="checkbox"><span><strong>文化幣折抵</strong>：富邦美術館、松菸 VR、華山《與幾米頭碰頭》等支援 13–22 歲文化幣折抵，出發前先查餘額。</span></label>
+        </div>
+      </div>
+
+      <div class="m-card" style="background:#FFF1A8;">
+        <span class="tag tag-dark" style="margin-bottom:8px;">QUICK DECISION GUIDE</span>
+        <h3 style="font-size:19px;font-weight:900;margin-bottom:12px;">一句話決定這週末去哪</h3>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:14.5px;font-weight:800;">
+          <div class="m-card-sm">🎨 <strong>想看國際級真跡＋科技</strong>：信義區「富邦莫內展＋松菸 1874 VR」</div>
+          <div class="m-card-sm">🏛️ <strong>想省門票又逛一整天</strong>：鶯歌「新美館＋陶博雙年展（12/27 止）」</div>
+          <div class="m-card-sm">🎬 <strong>國中生愛電影與互動</strong>：新莊「國家影視聽中心（免費）」</div>
+          <div class="m-card-sm">🔭 <strong>數理建築深度放電</strong>：士林「天文館＋科教館高第特展」</div>
+          <div class="m-card-sm">📅 <strong>週一（12/28）不想撲空</strong>：華山雙新展、富邦、十三行或淡水古蹟</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-note">
+    資料快照：2026/12/24｜來源：雙北各場館官網與官方售票平台<br>
+    祝全家歲末連假出遊愉快！
+  </footer>
+</main>
+
+<!-- Mobile Bottom Navigation -->
+<nav class="bottom-nav" aria-label="手機快速導覽">
+  <a href="#explore" class="bnav-item active" data-sec="explore"><span class="ico">🔍</span><span>探索</span></a>
+  <a href="#routes" class="bnav-item" data-sec="routes"><span class="ico">🗺️</span><span>全日線</span></a>
+  <a href="#budget" class="bnav-item" data-sec="budget"><span class="ico">💰</span><span>試算</span></a>
+  <a href="#matrix" class="bnav-item" data-sec="matrix"><span class="ico">📅</span><span>開休館</span></a>
+  <a href="#checklist" class="bnav-item" data-sec="checklist"><span class="ico">✅</span><span>清單</span></a>
+</nav>
+
+<!-- Detail Bottom Sheet / Modal -->
+<div id="detail-modal" class="sheet-backdrop" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+  <div class="sheet-box" id="detail-content"></div>
+</div>
+
+<script id="outing-data" type="application/json">
+[
+  {
+    "id": "fubon-monet",
+    "name": "現代藝術百年：莫內到馬諦斯 II",
+    "venue": "富邦美術館",
+    "city": "台北市",
+    "district": "信義區",
+    "duration": "短程",
+    "hoursText": "1.5–2 小時",
+    "dates": "2026/12/12 – 2027/04/13",
+    "openHours": "週一至日 11:00–18:00（17:30 最後入場）",
+    "open1225": true,
+    "open1228": true,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 500,
+    "studentPrice": 400,
+    "priceNote": "全票 500 元；國中生現場憑證享優待票（試算暫以 400 元估，依現場牌價為準；可用文化幣）",
+    "reservation": "免預約",
+    "countdown": "",
+    "highlight": "美國托雷多美術館 57 件珍藏、53 位大師真跡，從印象派一路看到抽象藝術，極契合國中美術課綱。",
+    "url": "https://www.fubonartmuseum.org/ExhibitionDetail?PKNO=X008CJZR",
+    "tagColor": "#FF4D8D"
+  },
+  {
+    "id": "songshan-vr",
+    "name": "《1874 那一夜：印象派在巴黎》VR",
+    "venue": "松山文創園區 XR PLAYHOUSE",
+    "city": "台北市",
+    "district": "信義區",
+    "duration": "短程",
+    "hoursText": "約 1 小時",
+    "dates": "2026/12/01 – 2027/06/30",
+    "openHours": "週一至日 10:00–18:00（17:00 最後入場）",
+    "open1225": true,
+    "open1228": true,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 750,
+    "studentPrice": 750,
+    "priceNote": "單人 800 元；假日 4 人以上／平日 2 人以上優惠 750 元／人（須線上預約場次）",
+    "reservation": "需線上預約",
+    "countdown": "",
+    "highlight": "奧塞美術館共同考證製作，戴 VR 自由走動穿越回 1874 印象派首展，與富邦美術館絕配串聯。",
+    "url": "https://www.songshanculturalpark.org/exhibition/activity/840b0803-826e-407f-bd62-8447b51cf9c2",
+    "tagColor": "#3A86FF"
+  },
+  {
+    "id": "huashan-photoark",
+    "name": "國家地理影像方舟 20 週年特展",
+    "venue": "華山 1914 東 2C、D 館",
+    "city": "台北市",
+    "district": "中正區",
+    "duration": "短程",
+    "hoursText": "1.5–2 小時",
+    "dates": "2026/12/25（開展）– 2027/04/06",
+    "openHours": "週一至日 10:00–18:00（17:30 最後入場）",
+    "open1225": true,
+    "open1228": true,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 420,
+    "studentPrice": 420,
+    "priceNote": "展期單人 450 元；雙人套票 840 元（4 人買 2 組平均 420 元／人）",
+    "reservation": "免預約",
+    "countdown": "12/25 新開展",
+    "highlight": "攝影師 Joel Sartore 拍攝全球瀕危物種與台灣原生物種，視覺震撼且啟發國中生態保育思辨。",
+    "url": "https://www.mediasphere.com.tw/exhibitions/131",
+    "tagColor": "#00C2A8"
+  },
+  {
+    "id": "huashan-jimmy",
+    "name": "《與幾米頭碰頭》全境式沉浸互動展",
+    "venue": "華山 1914 東 3A 館",
+    "city": "台北市",
+    "district": "中正區",
+    "duration": "短程",
+    "hoursText": "1–1.5 小時",
+    "dates": "2026/12/24（開展）– 2027/02/14",
+    "openHours": "週一至日 10:00–18:00（17:00 最晚入場）",
+    "open1225": true,
+    "open1228": true,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 440,
+    "studentPrice": 440,
+    "priceNote": "展期單人 450 元；雙人票 880 元（4 人買 2 組平均 440 元／人，可用文化幣）",
+    "reservation": "免預約（現場控管）",
+    "countdown": "12/24 新開展",
+    "highlight": "16×16×4 公尺五面投影＋三面互動聲光，串聯《向左走．向右走》等三部經典，療癒包覆感強。",
+    "url": "https://tickets.udnfunlife.com/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G64OJ2",
+    "tagColor": "#FF7B54"
+  },
+  {
+    "id": "tdm-songshan",
+    "name": "台灣設計館＋不只是圖書館",
+    "venue": "松山文創園區 A7",
+    "city": "台北市",
+    "district": "信義區",
+    "duration": "短程",
+    "hoursText": "1.5–2 小時",
+    "dates": "常態策展空間",
+    "openHours": "週二至日 10:00–18:00（週一休館）",
+    "open1225": true,
+    "open1228": false,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 100,
+    "studentPrice": 100,
+    "priceNote": "單一門票 100 元，當日可自由進出設計館與不只是圖書館",
+    "reservation": "免預約",
+    "countdown": "",
+    "highlight": "全球華人首座設計主題博物館，展出國內外設計大獎作品與質感閱讀空間，適合串聯鐵博館。",
+    "url": "https://www.tdri.org.tw/zh-TW/service-and-space/taiwan-design-museum",
+    "tagColor": "#FFD60A"
+  },
+  {
+    "id": "moca-taipei",
+    "name": "臺北當代藝術館 歲末暫別企劃",
+    "venue": "臺北當代藝術館",
+    "city": "台北市",
+    "district": "大同區",
+    "duration": "短程",
+    "hoursText": "1.5–2 小時",
+    "dates": "2026/12/31 舉辦「當代館，晚點見」巡禮",
+    "openHours": "週二至日 10:00–18:00（週一休館）",
+    "open1225": true,
+    "open1228": false,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 100,
+    "studentPrice": 50,
+    "priceNote": "全票 100 元、台北市民／學生 50 元；週六日及國定假日 10:00–12:00 親子同行免費",
+    "reservation": "免預約",
+    "countdown": "12/31 暫別巡禮",
+    "highlight": "整修前夕壓軸檔期！一次看 MoCA STUDIO 當期展覽與 2026 關渡國際動畫節串聯放映。",
+    "url": "https://www.mocataipei.org.tw/",
+    "tagColor": "#FF4D8D"
+  },
+  {
+    "id": "tfam-sakamoto",
+    "name": "《坂本龍一｜觀音．聽時》大型回顧展",
+    "venue": "臺北市立美術館",
+    "city": "台北市",
+    "district": "中山區",
+    "duration": "半日遊",
+    "hoursText": "2.5–3 小時",
+    "dates": "2026/10/31 – 2027/03/14",
+    "openHours": "週二至五、日 09:30–17:30；週六至 20:30（週一休館）",
+    "open1225": true,
+    "open1228": false,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 30,
+    "studentPrice": 15,
+    "priceNote": "全票 30 元、台北市民／學生 15 元（週六 17–19 時場次 0 元）；必先 OPENTIX 預約",
+    "reservation": "強制 OPENTIX 預約",
+    "countdown": "",
+    "highlight": "7 組大型聲光水霧與數據裝置，攜手高谷史郎、真鍋大度，音樂與科技藝術迷必朝聖。",
+    "url": "https://goutplay.com/2026/10/27/2026-ryuichi-sakamoto-tfam-exhibition-reservation-guide/",
+    "tagColor": "#3A86FF"
+  },
+  {
+    "id": "jut-fujimoto",
+    "name": "《藤本壯介建築展：原初．未來．森》",
+    "venue": "忠泰美術館＋建國啤酒廠",
+    "city": "台北市",
+    "district": "大安／中山區",
+    "duration": "半日遊",
+    "hoursText": "2–3 小時",
+    "dates": "2026/08/15 – 2027/01/03（即將閉展）",
+    "openHours": "週二至日 10:00–18:00（週一休館）",
+    "open1225": true,
+    "open1228": false,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 250,
+    "studentPrice": 200,
+    "priceNote": "全票 250 元、學生 200 元（一票逛雙展區；週三憑學生證免費）",
+    "reservation": "免預約",
+    "countdown": "1/3 閉展倒數",
+    "highlight": "展出逾百件模型與 2025 大阪萬博〈環形大屋頂〉1:5 大型局部模型，激發空間幾何與設計力。",
+    "url": "https://jam.jutfoundation.org.tw/exhibition/5639",
+    "tagColor": "#00C2A8"
+  },
+  {
+    "id": "ntm-main",
+    "name": "國立臺灣博物館（本館＋古生物館）",
+    "venue": "國立臺灣博物館",
+    "city": "台北市",
+    "district": "中正區",
+    "duration": "半日遊",
+    "hoursText": "2–3 小時",
+    "dates": "常設展全年開放",
+    "openHours": "週二至日 09:30–17:00（週一休館，國定假日照開）",
+    "open1225": true,
+    "open1228": false,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 30,
+    "studentPrice": 15,
+    "priceNote": "兩館聯票全票 30 元、學生半票 15 元（四館聯票 130／65 元可延伸鐵道部）",
+    "reservation": "免預約",
+    "countdown": "",
+    "highlight": "百年日治古蹟建築內一次看盡台灣自然人文史、巨型恐龍化石骨架與立體標本牆，CP 值天花板。",
+    "url": "https://www.ntm.gov.tw/cp.aspx?n=5451",
+    "tagColor": "#FF7B54"
+  },
+  {
+    "id": "npm-taipei",
+    "name": "國立故宮博物院北院（12/29 新展《故宮之最》）",
+    "venue": "故宮北部院區",
+    "city": "台北市",
+    "district": "士林區",
+    "duration": "半日遊",
+    "hoursText": "3–4 小時",
+    "dates": "常設全年；《故宮之最》12/29 – 2027/03/28",
+    "openHours": "週二至日 09:00–17:00（週一休館）",
+    "open1225": true,
+    "open1228": false,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 150,
+    "studentPrice": 0,
+    "priceNote": "台灣籍成人 150 元；未滿 18 歲及本國在學學生全面免費",
+    "reservation": "免預約",
+    "countdown": "12/29 新展",
+    "highlight": "經典文物對應國中歷史國文；12/29《故宮之最》展出「最大字」與「最長卷」書畫，趣味十足。",
+    "url": "https://www.npm.gov.tw/Exhibition-Content.aspx?sno=04014697&l=1",
+    "tagColor": "#FFD60A"
+  },
+  {
+    "id": "nmh-taipei",
+    "name": "國立歷史博物館（三檔當期特展＋常設展）",
+    "venue": "國立歷史博物館",
+    "city": "台北市",
+    "district": "中正區",
+    "duration": "半日遊",
+    "hoursText": "2.5–3 小時",
+    "dates": "酒文化至 3/1｜動物沉浸至 3/21｜女性藝術至 1/17",
+    "openHours": "週二至日 10:00–18:00（週一休館，國定假日照開）",
+    "open1225": true,
+    "open1228": false,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 80,
+    "studentPrice": 40,
+    "priceNote": "全票 80 元、學生優待票 40 元（一票逛 1–5 樓，略過 B1 兒童區即可）",
+    "reservation": "免預約",
+    "countdown": "",
+    "highlight": "百年建築重啟後一次看足 AI 動物圖樣沉浸展、島嶼酒文化與台灣女性藝術百年特展。",
+    "url": "https://www.nmh.gov.tw/News_Actives_photo.aspx?n=6983&sms=13323",
+    "tagColor": "#FF4D8D"
+  },
+  {
+    "id": "nrm-taipei",
+    "name": "國家鐵道博物館（柴電工場常設展）",
+    "venue": "國家鐵道博物館（原臺北機廠）",
+    "city": "台北市",
+    "district": "信義區",
+    "duration": "半日遊",
+    "hoursText": "2–3 小時",
+    "dates": "常態開放",
+    "openHours": "週二至日 09:30–17:00（週一休館）",
+    "open1225": true,
+    "open1228": false,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 100,
+    "studentPrice": 50,
+    "priceNote": "全票 100 元、學生優待票 50 元（可步行串聯松菸台灣設計館成全日遊）",
+    "reservation": "免預約",
+    "countdown": "",
+    "highlight": "保留 1935 年日治與美援柴電工場建築、軌道與實體車輛，工業機械迷與國中生超愛。",
+    "url": "https://www.nrm.gov.tw/cp.aspx?n=3319",
+    "tagColor": "#3A86FF"
+  },
+  {
+    "id": "cksmh-free",
+    "name": "中正紀念堂 免費室內特展群",
+    "venue": "國立中正紀念堂",
+    "city": "台北市",
+    "district": "中正區",
+    "duration": "半日遊",
+    "hoursText": "2–2.5 小時",
+    "dates": "《烙藝于圖》12/24–1/14｜新宿舍運動至 1/31",
+    "openHours": "週一至日 09:00–18:00（天天開放）",
+    "open1225": true,
+    "open1228": true,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 0,
+    "studentPrice": 0,
+    "priceNote": "全區免費參觀，免預約",
+    "reservation": "免預約",
+    "countdown": "12/24 新展",
+    "highlight": "全室內寬敞動線，一次看 12/24 新展烙畫雙年展、校園宿舍設計展與自由花蕊民主常設展。",
+    "url": "https://www.cksmh.gov.tw/CalendarInnerPage.aspx?n=6266&Date=2026-12-30",
+    "tagColor": "#00C2A8"
+  },
+  {
+    "id": "shilin-combo",
+    "name": "士林雙館：科教館《高第特展》＋天文館",
+    "venue": "科教館＋臺北天文館",
+    "city": "台北市",
+    "district": "士林區",
+    "duration": "全日遊",
+    "hoursText": "5–6 小時",
+    "dates": "高第 12/23–2027/04/06｜星塵之眼至 2027/03/01",
+    "openHours": "週二至五 09:00–17:00；假日科教至 18:00、天文週六至 20:00（週一休館）",
+    "open1225": true,
+    "open1228": false,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 660,
+    "studentPrice": 550,
+    "priceNote": "高第全票 520／學生 480＋天文展示場 40／20＋劇場 100／50（「星塵之眼」免費）",
+    "reservation": "劇場可前 3 日電約",
+    "countdown": "12/23 新開展",
+    "highlight": "兩館步行 2 分鐘！高第手稿與 3D 懸鏈線模型結合球幕星象與梵谷星夜互動，數理藝術雙收。",
+    "url": "https://www.shoppingdesign.com.tw/post/view/13982",
+    "tagColor": "#FF7B54"
+  },
+  {
+    "id": "fuzhong15",
+    "name": "《日常魔法－電影院與我們的故事》",
+    "venue": "府中15",
+    "city": "新北市",
+    "district": "板橋區",
+    "duration": "短程",
+    "hoursText": "1–1.5 小時（加電影 3h）",
+    "dates": "2026/12/04 – 2027/06/13",
+    "openHours": "展覽 09:30–17:00（每月首週一休館，12/28 正常開館）",
+    "open1225": true,
+    "open1228": true,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 0,
+    "studentPrice": 0,
+    "priceNote": "3F–5F 展覽免費；B1 紀錄片放映院 20 元／張（避開 12/27 嬰兒車場次）",
+    "reservation": "展覽免預約",
+    "countdown": "",
+    "highlight": "捷運府中站旁純室內！與國家影視聽中心合辦，三層樓探索台灣電影院歷史與影像科技。",
+    "url": "https://www.culture.ntpc.gov.tw/fuzhong15_chi/xceventsnews/cont?xsmsid=0G253383051989052655&sid=0Q325429845416084175",
+    "tagColor": "#00C2A8"
+  },
+  {
+    "id": "pinglin-tea",
+    "name": "《山海菁》＋《烹茶煨鴨腳》特展",
+    "venue": "新北市坪林茶業博物館",
+    "city": "新北市",
+    "district": "坪林區",
+    "duration": "短程",
+    "hoursText": "1–1.5 小時",
+    "dates": "《山海菁》12/22 新開展｜茶食展至 2027/06/22",
+    "openHours": "平日 09:00–17:00；週末 09:00–17:30（12/28 正常開館）",
+    "open1225": true,
+    "open1228": true,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 80,
+    "studentPrice": 0,
+    "priceNote": "全票 80 元；國內在學學生與新北市民免費",
+    "reservation": "免預約",
+    "countdown": "12/22 新開展",
+    "highlight": "借鏡《山海經》博物誌視角說茶山生態，B1 探索台日韓茶食文化與未來太空茶會。",
+    "url": "https://www.tea.ntpc.gov.tw/xmdoc?xsmsid=0G266543806125384210",
+    "tagColor": "#FFD60A"
+  },
+  {
+    "id": "yingge-combo",
+    "name": "鶯歌雙館：新北市美術館＋陶博館雙年展",
+    "venue": "新北市美術館＋鶯歌陶瓷博物館",
+    "city": "新北市",
+    "district": "鶯歌區",
+    "duration": "全日遊",
+    "hoursText": "5–6 小時（單館各 2–3h）",
+    "dates": "新美《無主之歌》12/19–3/21｜陶博雙年展至 12/27！",
+    "openHours": "新美館 12/28 週一休；陶博館 12/28 照開（12/25–27 雙館皆開）",
+    "open1225": true,
+    "open1228": false,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 180,
+    "studentPrice": 0,
+    "priceNote": "雙館全票合計 180 元（100+80）；兩位國中生雙館皆免費！",
+    "reservation": "一般展免預約",
+    "countdown": "雙年展 12/27 止",
+    "highlight": "兩館步行 10 分鐘！新美館當代大展＋前輩畫家聯展，搭配兩年一度國際陶藝雙年展最後一週。",
+    "url": "https://ntcart.museum/info.aspx",
+    "tagColor": "#FF4D8D"
+  },
+  {
+    "id": "tfai-xinzhuang",
+    "name": "《有可能的任務》影視幕後互動特展",
+    "venue": "國家電影及視聽文化中心",
+    "city": "新北市",
+    "district": "新莊區",
+    "duration": "半日遊",
+    "hoursText": "2–3 小時（加電影 4h）",
+    "dates": "2026 常期特展",
+    "openHours": "週三至日 11:00–20:00（12/28 週一、12/29 週二雙休）",
+    "open1225": true,
+    "open1228": false,
+    "open1229": false,
+    "open1231": true,
+    "adultPrice": 0,
+    "studentPrice": 0,
+    "priceNote": "2F 特展免費（附免費語音導覽機）；影廳修復片全票 220–280／學生 180–220 元",
+    "reservation": "特展免預約",
+    "countdown": "",
+    "highlight": "體驗《俠女》擬音、《魔法阿媽》配音、綠幕剪輯與膠卷修復，需自備手機互動，國中生超有感。",
+    "url": "https://www.tfai.org.tw/zh/page/current.html",
+    "tagColor": "#3A86FF"
+  },
+  {
+    "id": "sshm-bali",
+    "name": "《馭風乘浪》南島船舶＋《阮ê海海人生》",
+    "venue": "新北市立十三行博物館",
+    "city": "新北市",
+    "district": "八里區",
+    "duration": "半日遊",
+    "hoursText": "2–3 小時",
+    "dates": "《馭風乘浪》至 2027/05/09｜《海海人生》至 2027/03/01",
+    "openHours": "平日 09:30–17:00；週末至 18:00（12/28 正常開館）",
+    "open1225": true,
+    "open1228": true,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 80,
+    "studentPrice": 0,
+    "priceNote": "全票 80 元；國內在學學生與新北市民免費",
+    "reservation": "免預約",
+    "countdown": "",
+    "highlight": "深入南島語族航海考古與獲雙國際設計獎的台韓海洋文化對比，緊扣國中歷史地理。",
+    "url": "https://www.sshm.ntpc.gov.tw/xmdoc?xsmsid=0G244541084921596757",
+    "tagColor": "#00C2A8"
+  },
+  {
+    "id": "mwr-yonghe",
+    "name": "《光在萬物》特展＋世界宗教常設展",
+    "venue": "世界宗教博物館（比漾廣場 6–7F）",
+    "city": "新北市",
+    "district": "永和區",
+    "duration": "半日遊",
+    "hoursText": "2–2.5 小時",
+    "dates": "特展至 2026/12/31 閉展（最後倒數！）",
+    "openHours": "週二至日 10:00–17:00（週一休館）",
+    "open1225": true,
+    "open1228": false,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 300,
+    "studentPrice": 270,
+    "priceNote": "一票通全票 300 元、學生／中永和居民 270 元（純室內百貨共構）",
+    "reservation": "免預約",
+    "countdown": "12/31 閉展倒數",
+    "highlight": "光影哲學特展沈靜有深度，常設展陳列世界經典宗教建築模型（略過兒童館即可），雨天首選。",
+    "url": "https://www.mwr.org.tw/xmdoc/cont?xsmsid=0H305737466544602901",
+    "tagColor": "#FF7B54"
+  },
+  {
+    "id": "nhrm-xindian",
+    "name": "《創傷的發光體》特展＋白色恐怖歷史現場",
+    "venue": "國家人權博物館景美紀念園區",
+    "city": "新北市",
+    "district": "新店區",
+    "duration": "半日遊",
+    "hoursText": "2–3 小時",
+    "dates": "《創傷的發光體》2026/12/01 – 2027/11/07",
+    "openHours": "週二至日 09:00–17:00（週一休館）",
+    "open1225": true,
+    "open1228": false,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 0,
+    "studentPrice": 0,
+    "priceNote": "全園區免費入園（目前暫無法停車，建議搭環狀線十四張站步行 5 分鐘）",
+    "reservation": "免預約",
+    "countdown": "12 月新展",
+    "highlight": "實地走進仁愛樓押房與第一法庭，搭配女性受難者群像新展，深度連結國中台灣戰後史。",
+    "url": "https://www.nhrm.gov.tw/w/nhrm/ExhibitionA",
+    "tagColor": "#3A86FF"
+  },
+  {
+    "id": "tamsui-museum",
+    "name": "《潮向：淡水與亞洲海上網絡》＋光映淡水",
+    "venue": "新北市立淡水古蹟博物館",
+    "city": "新北市",
+    "district": "淡水區",
+    "duration": "半日遊",
+    "hoursText": "2.5–3.5 小時",
+    "dates": "2026/12/05 – 2027/10/30",
+    "openHours": "平日 09:30–17:00；假日 09:30–18:00（12/28 正常開館）",
+    "open1225": true,
+    "open1228": true,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 80,
+    "studentPrice": 0,
+    "priceNote": "全票 80 元一票遊紅毛城／小白宮／滬尾礮臺；學生與新北市民免費",
+    "reservation": "免預約",
+    "countdown": "",
+    "highlight": "聚焦四百年前荷蘭東印度公司與淡水跨洋貿易，搭配紅毛城互動劇場（館間需短距步行）。",
+    "url": "https://www.tshs.ntpc.gov.tw/xmdoc/cont?xsmsid=0g245656224351531469&sid=0Q338378697114014178",
+    "tagColor": "#FFD60A"
+  },
+  {
+    "id": "gold-museum",
+    "name": "《金銀島—大航海時代產金傳說》＋園區展館",
+    "venue": "新北市立黃金博物館",
+    "city": "新北市",
+    "district": "瑞芳區",
+    "duration": "全日遊",
+    "hoursText": "4–5 小時（含車程串聯）",
+    "dates": "即日起至 2027/08/22",
+    "openHours": "平日 09:30–17:00；假日 09:30–18:00（12/28 正常開館）",
+    "open1225": true,
+    "open1228": true,
+    "open1229": true,
+    "open1231": true,
+    "adultPrice": 80,
+    "studentPrice": 0,
+    "priceNote": "全票 80 元；國內在學學生與新北市民免費（館間有山坡階梯，雨天需備傘）",
+    "reservation": "免預約",
+    "countdown": "",
+    "highlight": "大地館 3F 展出 400 年前日西金銀幣與 30 幅古地圖，貼合國中世界史大航海時代。",
+    "url": "https://www.gep.ntpc.gov.tw/xmdoc/cont?xsmsid=0G246368552167800609",
+    "tagColor": "#FF7B54"
+  }
+]
+</script>
+
+<script>
+(function() {
+  "use strict";
+  const items = JSON.parse(document.getElementById("outing-data").textContent);
+
+  const filterState = {
+    city: "all",
+    dur: "all",
+    monOnly: false,
+    freeStu: false,
+    countdownOnly: false,
+    query: ""
+  };
+
+  let highlightMon = false;
+  let tableMonOnly = false;
+
+  // Load persisted selections
+  const STORAGE_CALC = "tp_outing_calc_202612";
+  const STORAGE_CHECK = "tp_outing_check_202612";
+
+  let selectedCalcIds = new Set(["yingge-combo", "tfai-xinzhuang"]);
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_CALC));
+    if (Array.isArray(saved)) selectedCalcIds = new Set(saved);
+  } catch (e) {}
+
+  function saveCalc() {
+    try { localStorage.setItem(STORAGE_CALC, JSON.stringify(Array.from(selectedCalcIds))); } catch (e) {}
+  }
+
+  function formatNTD(n) {
+    return "NT$ " + Number(n || 0).toLocaleString("zh-TW");
+  }
+
+  function familyCost(item) {
+    return (Number(item.adultPrice) || 0) * 2 + (Number(item.studentPrice) || 0) * 2;
+  }
+
+  function fullFourCost(item) {
+    return (Number(item.adultPrice) || 0) * 4;
+  }
+
+  function clearEl(el) {
+    while (el.firstChild) el.removeChild(el.firstChild);
+  }
+
+  function makeEl(tag, className, text) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text !== undefined && text !== null) el.textContent = text;
+    return el;
+  }
+
+  function createSpotCard(item) {
+    const card = makeEl("article", "spot-card");
+    card.style.borderTop = "7px solid " + (item.tagColor || "#FFD60A");
+
+    const top = makeEl("div");
+    const meta = makeEl("div", "spot-meta");
+    meta.appendChild(makeEl("span", "tag tag-yellow", item.city.replace("市","") + "・" + item.district));
+    meta.appendChild(makeEl("span", "tag tag-blue", item.hoursText));
+    if (item.studentPrice === 0) meta.appendChild(makeEl("span", "tag tag-green", "國中生免費"));
+    if (item.countdown) meta.appendChild(makeEl("span", "tag tag-red", item.countdown));
+    else if (item.open1228) meta.appendChild(makeEl("span", "tag tag-teal", "12/28 有開"));
+    top.appendChild(meta);
+
+    top.appendChild(makeEl("h3", "spot-title", item.name));
+    top.appendChild(makeEl("div", "spot-venue", "📍 " + item.venue));
+    top.appendChild(makeEl("p", "spot-desc", item.highlight));
+
+    const foot = makeEl("div", "spot-foot");
+    const cost = familyCost(item);
+    foot.appendChild(makeEl("span", "", cost === 0 ? "✨ 四人免費" : "四人估 " + formatNTD(cost)));
+    foot.appendChild(makeEl("span", "", item.reservation + " ›"));
+
+    card.appendChild(top);
+    card.appendChild(foot);
+    card.addEventListener("click", () => openDetailSheet(item));
+    return card;
+  }
+
+  function openDetailSheet(item) {
+    const modal = document.getElementById("detail-modal");
+    const box = document.getElementById("detail-content");
+    clearEl(box);
+
+    box.appendChild(makeEl("div", "sheet-handle"));
+
+    const topRow = makeEl("div");
+    topRow.style.display = "flex";
+    topRow.style.justifyContent = "space-between";
+    topRow.style.alignItems = "flex-start";
+    topRow.style.gap = "10px";
+
+    const titleWrap = makeEl("div");
+    const tags = makeEl("div", "spot-meta");
+    tags.style.marginBottom = "8px";
+    tags.appendChild(makeEl("span", "tag tag-yellow", item.city + "・" + item.district));
+    tags.appendChild(makeEl("span", "tag tag-blue", item.duration + "（" + item.hoursText + "）"));
+    if (item.open1228) tags.appendChild(makeEl("span", "tag tag-green", "12/28 週一照開"));
+    else tags.appendChild(makeEl("span", "tag tag-pink", "12/28 週一休館"));
+    titleWrap.appendChild(tags);
+
+    const h2 = makeEl("h2", "", item.name);
+    h2.id = "sheet-title";
+    h2.style.fontSize = "21px";
+    h2.style.fontWeight = "900";
+    h2.style.lineHeight = "1.28";
+    titleWrap.appendChild(h2);
+
+    const closeBtn = makeEl("button", "m-btn", "✕");
+    closeBtn.style.minWidth = "40px";
+    closeBtn.style.padding = "6px 10px";
+    closeBtn.setAttribute("aria-label", "關閉視窗");
+    closeBtn.addEventListener("click", closeSheet);
+
+    topRow.appendChild(titleWrap);
+    topRow.appendChild(closeBtn);
+    box.appendChild(topRow);
+
+    const rows = [
+      ["場館地點", item.venue + "（" + item.city + item.district + "）"],
+      ["展期／日期", item.dates],
+      ["營業時間", item.openHours],
+      ["門票與預約", item.priceNote + "｜" + item.reservation],
+      ["四人預算估計", "2 大＋2 國中生約 " + (familyCost(item) === 0 ? "免費" : formatNTD(familyCost(item)))],
+      ["大人與國中生亮點", item.highlight]
+    ];
+
+    const list = makeEl("div");
+    list.style.marginTop = "14px";
+    rows.forEach(([k, v]) => {
+      const row = makeEl("div", "detail-row");
+      row.appendChild(makeEl("div", "detail-label", k));
+      row.appendChild(makeEl("div", "detail-val", v));
+      list.appendChild(row);
+    });
+    box.appendChild(list);
+
+    const btnBar = makeEl("div");
+    btnBar.style.display = "flex";
+    btnBar.style.flexWrap = "wrap";
+    btnBar.style.gap = "10px";
+    btnBar.style.marginTop = "14px";
+
+    if (item.url) {
+      const a = makeEl("a", "m-btn btn-blue", "官方／售票頁 ↗");
+      a.href = item.url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.style.flex = "1";
+      btnBar.appendChild(a);
+    }
+
+    const mapLink = makeEl("a", "m-btn btn-yellow", "📍 Google 地圖");
+    mapLink.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(item.city + " " + item.venue);
+    mapLink.target = "_blank";
+    mapLink.rel = "noopener noreferrer";
+    mapLink.style.flex = "1";
+    btnBar.appendChild(mapLink);
+
+    const inCalc = selectedCalcIds.has(item.id);
+    const calcBtn = makeEl("button", "m-btn " + (inCalc ? "btn-pink" : "btn-teal"), inCalc ? "✓ 已在預算試算" : "+ 加入預算試算");
+    calcBtn.style.width = "100%";
+    calcBtn.addEventListener("click", () => {
+      if (selectedCalcIds.has(item.id)) selectedCalcIds.delete(item.id);
+      else selectedCalcIds.add(item.id);
+      saveCalc();
+      renderBudgetCalc();
+      openDetailSheet(item);
+    });
+    btnBar.appendChild(calcBtn);
+
+    box.appendChild(btnBar);
+    modal.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeSheet() {
+    document.getElementById("detail-modal").classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  function renderExplorer() {
+    const q = filterState.query.trim().toLowerCase();
+    const filtered = items.filter(it => {
+      if (filterState.city !== "all" && it.city !== filterState.city) return false;
+      if (filterState.dur !== "all" && it.duration !== filterState.dur) return false;
+      if (filterState.monOnly && !it.open1228) return false;
+      if (filterState.freeStu && it.studentPrice !== 0) return false;
+      if (filterState.countdownOnly && !it.countdown) return false;
+      if (q) {
+        const hay = (it.name + it.venue + it.city + it.district + it.highlight).toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    const isFiltered = filterState.city !== "all" || filterState.dur !== "all" || filterState.monOnly || filterState.freeStu || filterState.countdownOnly || q !== "";
+    document.getElementById("btn-reset-filters").style.display = isFiltered ? "inline-block" : "none";
+    document.getElementById("explorer-summary").textContent =
+      "顯示 " + filtered.length + " 項活動（共 " + items.length + " 項）";
+
+    const container = document.getElementById("explorer-cards");
+    clearEl(container);
+    if (filtered.length === 0) {
+      const empty = makeEl("div", "m-card", "沒有完全符合的場館，試試放寬篩選條件或清除關鍵字！");
+      empty.style.gridColumn = "1 / -1";
+      empty.style.textAlign = "center";
+      empty.style.fontWeight = "800";
+      container.appendChild(empty);
+    } else {
+      filtered.forEach(it => container.appendChild(createSpotCard(it)));
+    }
+  }
+
+  function renderBudgetCalc() {
+    const picker = document.getElementById("calc-picker");
+    clearEl(picker);
+    items.forEach(item => {
+      const checked = selectedCalcIds.has(item.id);
+      const lbl = makeEl("label", "calc-item" + (checked ? " checked" : ""));
+      const cb = document.createElement("input");
+      cb.type = "checkbox";
+      cb.checked = checked;
+      cb.addEventListener("change", () => {
+        if (cb.checked) selectedCalcIds.add(item.id);
+        else selectedCalcIds.delete(item.id);
+        saveCalc();
+        renderBudgetCalc();
+      });
+      lbl.appendChild(cb);
+      const cost = familyCost(item);
+      lbl.appendChild(makeEl("span", "", item.name + "（" + (cost === 0 ? "免費" : cost + "元") + "）"));
+      picker.appendChild(lbl);
+    });
+
+    let totalCost = 0;
+    let totalSaved = 0;
+    items.forEach(item => {
+      if (selectedCalcIds.has(item.id)) {
+        const c = familyCost(item);
+        totalCost += c;
+        totalSaved += Math.max(0, fullFourCost(item) - c);
+      }
+    });
+
+    document.getElementById("calc-count").textContent = String(selectedCalcIds.size);
+    document.getElementById("calc-total").textContent = formatNTD(totalCost);
+    document.getElementById("calc-saved").textContent = formatNTD(totalSaved);
+
+    const bars = document.getElementById("budget-bars");
+    clearEl(bars);
+    const sample = [
+      { label: "新莊影視聽 / 中正免費展", cost: 0, color: "#00C2A8" },
+      { label: "北美館坂本龍一（4人）", cost: 90, color: "#3A86FF" },
+      { label: "鶯歌雙館全日（國中免費）", cost: 360, color: "#FFD60A" },
+      { label: "信義鐵博＋台灣設計館", cost: 700, color: "#FF7B54" },
+      { label: "華山影像方舟（雙人套×2）", cost: 1680, color: "#FF4D8D" },
+      { label: "松菸 VR《1874》4人優惠", cost: 3000, color: "#9B5DE5" }
+    ];
+    sample.forEach(s => {
+      const wrap = makeEl("div");
+      const top = makeEl("div", "bar-row-label");
+      top.appendChild(makeEl("span", "", s.label));
+      top.appendChild(makeEl("span", "", s.cost === 0 ? "免費" : formatNTD(s.cost)));
+      const track = makeEl("div", "bar-track");
+      const fill = makeEl("div", "bar-fill");
+      fill.style.width = Math.max(3, Math.round((s.cost / 3000) * 100)) + "%";
+      fill.style.background = s.color;
+      track.appendChild(fill);
+      wrap.appendChild(top);
+      wrap.appendChild(track);
+      bars.appendChild(wrap);
+    });
+  }
+
+  function renderMatrix() {
+    const tbody = document.getElementById("matrix-body");
+    clearEl(tbody);
+    items.forEach(item => {
+      if (tableMonOnly && !item.open1228) return;
+      const tr = document.createElement("tr");
+      if (highlightMon && item.open1228) tr.classList.add("hl-mon");
+      const tdName = makeEl("td", "", item.name);
+      tdName.style.cursor = "pointer";
+      tr.appendChild(tdName);
+      tr.appendChild(makeEl("td", "", item.city.replace("市","") + " " + item.district));
+      [item.open1225, true, item.open1228, item.open1229, item.open1231].forEach(isOpen => {
+        const td = document.createElement("td");
+        td.appendChild(makeEl("span", isOpen ? "status-open" : "status-closed", isOpen ? "開放" : "休館"));
+        tr.appendChild(td);
+      });
+      tr.addEventListener("click", () => openDetailSheet(item));
+      tbody.appendChild(tr);
+    });
+  }
+
+  // Filter Event Listeners
+  document.querySelectorAll("[data-f-city]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-f-city]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      filterState.city = btn.getAttribute("data-f-city");
+      renderExplorer();
+    });
+  });
+
+  document.querySelectorAll("[data-f-dur]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-f-dur]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      filterState.dur = btn.getAttribute("data-f-dur");
+      renderExplorer();
+    });
+  });
+
+  document.getElementById("btn-mon-only").addEventListener("click", (e) => {
+    filterState.monOnly = !filterState.monOnly;
+    e.currentTarget.classList.toggle("toggle-on", filterState.monOnly);
+    renderExplorer();
+  });
+
+  document.getElementById("btn-free-stu").addEventListener("click", (e) => {
+    filterState.freeStu = !filterState.freeStu;
+    e.currentTarget.classList.toggle("toggle-stu", filterState.freeStu);
+    renderExplorer();
+  });
+
+  document.getElementById("btn-countdown-only").addEventListener("click", (e) => {
+    filterState.countdownOnly = !filterState.countdownOnly;
+    e.currentTarget.classList.toggle("toggle-stu", filterState.countdownOnly);
+    renderExplorer();
+  });
+
+  const searchInput = document.getElementById("search-input");
+  const searchClear = document.getElementById("search-clear");
+  searchInput.addEventListener("input", () => {
+    filterState.query = searchInput.value;
+    searchClear.style.display = searchInput.value ? "block" : "none";
+    renderExplorer();
+  });
+  searchClear.addEventListener("click", () => {
+    searchInput.value = "";
+    filterState.query = "";
+    searchClear.style.display = "none";
+    renderExplorer();
+  });
+
+  document.getElementById("btn-reset-filters").addEventListener("click", () => {
+    filterState.city = "all";
+    filterState.dur = "all";
+    filterState.monOnly = false;
+    filterState.freeStu = false;
+    filterState.countdownOnly = false;
+    filterState.query = "";
+    searchInput.value = "";
+    searchClear.style.display = "none";
+    document.querySelectorAll("[data-f-city]").forEach(b => b.classList.toggle("active", b.getAttribute("data-f-city") === "all"));
+    document.querySelectorAll("[data-f-dur]").forEach(b => b.classList.toggle("active", b.getAttribute("data-f-dur") === "all"));
+    document.getElementById("btn-mon-only").classList.remove("toggle-on");
+    document.getElementById("btn-free-stu").classList.remove("toggle-stu");
+    document.getElementById("btn-countdown-only").classList.remove("toggle-stu");
+    renderExplorer();
+  });
+
+  document.getElementById("btn-reset-calc").addEventListener("click", () => {
+    selectedCalcIds.clear();
+    saveCalc();
+    renderBudgetCalc();
+  });
+
+  document.getElementById("btn-hl-mon").addEventListener("click", (e) => {
+    highlightMon = !highlightMon;
+    e.currentTarget.classList.toggle("active", highlightMon);
+    renderMatrix();
+  });
+
+  document.getElementById("btn-filter-mon-table").addEventListener("click", (e) => {
+    tableMonOnly = !tableMonOnly;
+    e.currentTarget.classList.toggle("active", tableMonOnly);
+    renderMatrix();
+  });
+
+  document.getElementById("hero-mon-btn").addEventListener("click", () => {
+    highlightMon = true;
+    document.getElementById("btn-hl-mon").classList.add("active");
+    renderMatrix();
+  });
+
+  // Checklist with localStorage
+  let savedChecks = {};
+  try { savedChecks = JSON.parse(localStorage.getItem(STORAGE_CHECK)) || {}; } catch (e) {}
+  document.querySelectorAll("#checklist-items .check-row").forEach(row => {
+    const key = row.getAttribute("data-ck");
+    const cb = row.querySelector("input");
+    if (savedChecks[key]) {
+      cb.checked = true;
+      row.classList.add("done");
+    }
+    cb.addEventListener("change", () => {
+      row.classList.toggle("done", cb.checked);
+      savedChecks[key] = cb.checked;
+      try { localStorage.setItem(STORAGE_CHECK, JSON.stringify(savedChecks)); } catch (e) {}
+    });
+  });
+
+  // Modal close handlers
+  document.getElementById("detail-modal").addEventListener("click", (e) => {
+    if (e.target.id === "detail-modal") closeSheet();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeSheet();
+  });
+
+  // Active nav highlight on scroll
+  const secIds = ["explore", "routes", "budget", "matrix", "checklist"];
+  const navLinks = document.querySelectorAll(".bnav-item, .desktop-nav a");
+  if ("IntersectionObserver" in window) {
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          navLinks.forEach(a => {
+            const href = a.getAttribute("href");
+            a.classList.toggle("active", href === "#" + id);
+          });
+        }
+      });
+    }, { rootMargin: "-25% 0px -65% 0px" });
+    secIds.forEach(id => {
+      const el = document.getElementById(id);
+      if (el) obs.observe(el);
+    });
+  }
+
+  document.getElementById("kpi-total").textContent = String(items.length);
+  renderExplorer();
+  renderBudgetCalc();
+  renderMatrix();
+})();
+</script>
+</body>
+</html>
